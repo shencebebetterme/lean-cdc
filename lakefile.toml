@@ -1,0 +1,9 @@
+name = "lean-cdc"
+version = "0.1.0"
+defaultTargets = ["CDC"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "CDC"
